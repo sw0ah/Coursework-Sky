@@ -62,7 +62,7 @@ def get_aeroplanes_with_keyword(cursor):
 
     cursor.execute(f"""
     SELECT callsign FROM flights
-    WHERE callsign LIKE '%{like}%'
+    WHERE callsign LIKE '{like}%'
     """)
 
     rows = cursor.fetchall()
